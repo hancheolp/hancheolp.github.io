@@ -4,345 +4,824 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Hancheol Park</title>
-  <meta name="description" content="Hancheol Park - AI Research Engineer working on efficient LLMs, VLMs, quantization, model compression, and reliable NLP." />
-  <meta property="og:title" content="Hancheol Park" />
-  <meta property="og:description" content="AI Research Engineer. Efficient foundation models, MoE quantization, on-device AI, and reliable NLP." />
-  <meta property="og:type" content="website" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
-    <nav class="nav" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Hancheol Park home">Hancheol Park</a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#awards">Awards</a>
-        <a href="#experience">Experience</a>
-        <a href="assets/CV_Hancheol_Park.pdf">CV</a>
-      </div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#news">News</a>
+      <a href="#research-interest">Research Interest</a>
+      <a href="#publication">Publication</a>
+      <a href="#patent">Patent</a>
+      <a href="#awards-honors">Awards &amp; Honors</a>
+      <a href="#public-highlights">Public Highlights</a>
     </nav>
   </header>
 
-  <main id="main" class="page" aria-labelledby="page-title">
-    <section id="top" class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Senior AI Research Engineer · Nota Inc.</p>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="page-title">
+      <div class="photo-frame">
+        <img src="assets/imgs/hcpark.png" alt="Hancheol Park profile photo" />
+      </div>
+      <div>
         <h1 id="page-title">Hancheol Park</h1>
-        <p class="lead">
-          I work on efficient foundation models, MoE-aware quantization, model compression,
-          on-device AI systems, and reliable NLP.
+        <p class="bio">
+          I am currently a Senior AI Research Engineer at Nota Inc., where I research and develop model compression and optimization techniques to build efficient AI models. I received my Ph.D. in Computer Science from the School of Computing at KAIST, where my research focused on Natural Language Processing under the supervision of Prof. Jong C. Park.
         </p>
-        <div class="hero-actions" aria-label="Profile links">
-          <a href="mailto:hancheolp@gmail.com">Email</a>
-          <a href="https://scholar.google.com/citations?user=RQxn_HYAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
-          <a href="https://github.com/hancheolp" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://huggingface.co/hancheolp" target="_blank" rel="noreferrer">Hugging Face</a>
-          <a href="https://www.linkedin.com/in/hancheol-park-10a5a6314/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a class="primary-link" href="assets/CV_Hancheol_Park.pdf">CV</a>
+          <div class="contact-lines">
+            <div><strong>Email:</strong> hancheolp (at) gmail.com</div>
+            <div><strong>Web:</strong> <a href="https://hancheolp.github.io">https://hancheolp.github.io</a></div>
+          </div>
+
+          <div class="social-row" aria-label="Profile links">
+            <a class="social-pill" href="https://scholar.google.com/citations?user=RQxn_HYAAAAJ" target="_blank" rel="noreferrer">
+              Google Scholar
+            </a>
+
+            <a class="social-pill" href="https://github.com/hancheolp" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+
+            <a class="social-pill" href="https://huggingface.co/hancheolp" target="_blank" rel="noreferrer">
+              Hugging Face
+            </a>
+
+            <a class="social-pill" href="https://www.linkedin.com/in/hancheol-park-10a5a6314/" target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>
+
+            <a class="social-pill social-cv" href="assets/cv/CV_Hancheol_Park.pdf">
+              CV
+            </a>
+          </div>
+      </div>
+    </section>
+
+
+    <section id="news" class="section" aria-labelledby="news-title">
+      <div class="section-head">
+        <h2 id="news-title">News</h2>
+      </div>
+
+      <div class="paged-list" data-page-size="7">
+        <article class="list-item" data-item>
+          <div class="item-main">
+            <h3>Two MoE quantization papers accepted to AdaptFM @ ICML 2026</h3>
+            <p>
+              Two papers on our MoE-specific quantization methods for MoE LLMs were accepted to
+              AdaptFM, an ICML 2026 workshop.
+            </p>
+            <div class="item-links">
+              <a class="mini-link" href="https://www.kipost.net/news/articleViewAmp.html?idxno=339062" target="_blank" rel="noreferrer">News Article</a>
+              <a class="mini-link" href="https://www.nota.ai/community/two-papers-discussing-quantization-methods-specialized-for-moe-llms-accepted-to-an-icml-2026-workshop" target="_blank" rel="noreferrer">Nota AI Blog</a>
+              <a class="mini-link" href="https://openreview.net/pdf?id=Wyhqwjl51A" target="_blank" rel="noreferrer">ICML 2026 (1)</a>
+              <a class="mini-link" href="https://openreview.net/pdf?id=H0NoX02erJ" target="_blank" rel="noreferrer">ICML 2026 (2)</a>
+            </div>
+          </div>
+          <span class="year-badge">2026</span>
+        </article>
+
+        <article class="list-item" data-item>
+          <div class="item-main">
+            <h3>NVIDIA Nemotron Hackathon Seoul</h3>
+            <p>
+              We won 1st place in Track C and were selected as the overall winner at the NVIDIA Nemotron Hackathon Seoul with our data-driven method for MoE model optimization.
+            </p>
+            <div class="item-links">
+              <a class="mini-link" href="https://www.youtube.com/watch?v=e8g-pzGPupg&amp;t=2041s" target="_blank" rel="noreferrer">YouTube</a>
+              <a class="mini-link" href="https://www.aitimes.kr/news/articleView.html?idxno=39724" target="_blank" rel="noreferrer">News Article</a>
+              <a class="mini-link" href="https://blogs.nvidia.co.kr/blog/nvidia-build-a-claw-korea-2026-recap/" target="_blank" rel="noreferrer">NVIDIA Blog</a>
+            </div>
+          </div>
+          <span class="year-badge">2026</span>
+        </article>
+
+        <article class="list-item" data-item>
+          <div class="item-main">
+            <h3>Official quantized Solar-Open-100B models released</h3>
+            <p>
+              We released official quantized variants of Solar-Open-100B from the Sovereign AI Foundation Model project using our MoE-specific quantization method.
+            </p>
+            <div class="item-links">
+              <a class="mini-link" href="https://huggingface.co/nota-ai/Solar-Open-100B-NotaMoEQuant-Int4" target="_blank" rel="noreferrer">Hugging Face (1)</a>
+              <a class="mini-link" href="https://huggingface.co/nota-ai/Solar-Open-100B-NotaMoEQuant-NVFP4" target="_blank" rel="noreferrer">Hugging Face (2)</a>
+              <a class="mini-link" href="https://arxiv.org/pdf/2606.05688" target="_blank" rel="noreferrer">Technical Report</a>
+              <a class="mini-link" href="https://www.nota.ai/community/notamoequantization-an-moe-specific-quantization-method-for-solar-open-100b" target="_blank" rel="noreferrer">Nota AI Blog</a>
+            </div>
+          </div>
+          <span class="year-badge">2026</span>
+        </article>
+
+        <article class="list-item" data-item>
+          <div class="item-main">
+            <h3>AWS technical blog on LLM optimization for Inferentia</h3>
+            <p>
+              AWS published a technical blog post introducing our LLM optimization and quantization techniques for AWS Inferentia.
+            </p>
+            <div class="item-links">
+              <a class="mini-link" href="https://aws.amazon.com/ko/blogs/tech/llm-model-quantization-techniques-for-aws-inferentia-by-nota-ai/" target="_blank" rel="noreferrer">AWS Blog</a>
+            </div>
+          </div>
+          <span class="year-badge">2026</span>
+        </article>
+      </div>
+    </section>
+    
+    <section id="research-interest" class="section" aria-labelledby="research-title">
+      <div class="section-head">
+        <h2 id="research-title">Research Interest</h2>
+      </div>
+
+      <div class="research-box">
+        <div class="research-row">
+          <div class="research-topic">Foundation Models</div>
+          <div class="research-detail">
+            <p>
+              LLM/VLM pretraining, instruction fine-tuning, retrieval-augmented generation,
+              RAG-aware fine-tuning, vLLM-based serving, custom model architecture integration
+              in vLLM, and model evaluation.
+            </p>
+            <div class="research-links">
+              <a href="https://huggingface.co/nota-ai/Solar-Open-100B-NotaMoEQuant-NVFP4" target="_blank" rel="noreferrer">Hugging Face</a>
+              <a href="https://www.nota.ai/community/deploying-an-efficient-vision-language-model-on-mobile-devices" target="_blank" rel="noreferrer">Nota AI Blog</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-row">
+          <div class="research-topic">Efficient AI</div>
+          <div class="research-detail">
+            <p>
+              Efficient LLMs/VLMs, lightweight neural architecture design, quantization,
+              pruning, knowledge distillation, model porting, graph optimization,
+              ONNX/TFLite conversion, and NPU/GPU-aware deployment.
+            </p>
+            <div class="research-links">
+              <a href="https://openreview.net/pdf?id=Wyhqwjl51A">ICML 2026 (1)</a>
+              <a href="https://openreview.net/pdf?id=H0NoX02erJ">ICML 2026 (2)</a>
+              <a href="https://arxiv.org/pdf/2606.05688">arXiv preprint</a>
+              <a href="https://aws.amazon.com/ko/blogs/tech/llm-model-quantization-techniques-for-aws-inferentia-by-nota-ai/" target="_blank" rel="noreferrer">AWS Inferentia Blog</a>
+              <a href="https://huggingface.co/nota-ai/Solar-Open-100B-NotaMoEQuant-Int4" target="_blank" rel="noreferrer">Hugging Face</a>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="research-row">
+          <div class="research-topic">Reliable NLP</div>
+          <div class="research-detail">
+            <p>
+              Hallucination mitigation, ambiguity detection, uncertainty estimation,
+              selective answering, uncertainty-aware generation, and confidence calibration.
+            </p>
+            <div class="research-links">
+              <a href="https://aclanthology.org/2025.coling-industry.38.pdf" target="_blank" rel="noreferrer">COLING 2025 (1)</a>
+              <a href="https://arxiv.org/pdf/2406.09719" target="_blank" rel="noreferrer">arXiv preprint (1)</a>
+              <a href="https://aclanthology.org/2025.genaidetect-1.19.pdf" target="_blank" rel="noreferrer">COLING 2025 (2)</a>
+              <a href="https://arxiv.org/pdf/2411.05547" target="_blank" rel="noreferrer">arXiv preprint (2)</a>
+              <a href="https://aclanthology.org/2023.acl-long.381.pdf" target="_blank" rel="noreferrer">ACL 2023</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-row">
+          <div class="research-topic">Human-Centric Computer Vision</div>
+          <div class="research-detail">
+            <p>
+              Image and video understanding, surveillance video analytics, event detection,
+              human activity recognition, and vision systems for user convenience and safety.
+            </p>
+            <div class="research-links">
+              <a href="https://openaccess.thecvf.com/content/CVPR2024W/AICity/papers/Shin_Road_Object_Detection_Robust_to_Distorted_Objects_at_the_Edge_CVPRW_2024_paper.pdf" target="_blank" rel="noreferrer">CVPR 2024 (1)</a>
+              <a href="https://openaccess.thecvf.com/content/CVPR2024W/AICity/papers/Kim_Cluster_Self-Refinement_for_Enhanced_Online_Multi-Camera_People_Tracking_CVPRW_2024_paper.pdf" target="_blank" rel="noreferrer">CVPR 2024 (2)</a>
+              <a href="https://openaccess.thecvf.com/content/ICCV2023W/VOTS/papers/Kristan_The_First_Visual_Object_Tracking_Segmentation_VOTS2023_Challenge_Results_ICCVW_2023_paper.pdf" target="_blank" rel="noreferrer">ICCV 2023</a>
+              <a href="https://openaccess.thecvf.com/content/CVPR2023W/AICity/papers/Kim_Addressing_the_Occlusion_Problem_in_Multi-Camera_People_Tracking_With_Human_CVPRW_2023_paper.pdf" target="_blank" rel="noreferrer">CVPR 2023 (1)</a>
+            </div>
+          </div>
         </div>
       </div>
-      <aside class="hero-card" aria-label="Research summary">
-        <div class="monogram" aria-hidden="true">HP</div>
-        <dl>
-          <div>
-            <dt>Current</dt>
-            <dd>Senior AI Research Engineer, Nota Inc.</dd>
-          </div>
-          <div>
-            <dt>Education</dt>
-            <dd>Ph.D. in Computer Science, KAIST</dd>
-          </div>
-          <div>
-            <dt>Location</dt>
-            <dd>Seoul, South Korea</dd>
-          </div>
-        </dl>
-      </aside>
     </section>
 
-    <section id="news" class="section section-first">
-      <div class="section-heading">
-        <h2>News</h2>
-        <p>2026 only, in chronological order.</p>
-      </div>
-      <ol class="timeline news-list">
-        <li>
-          <time datetime="2026-01-20">Jan 20, 2026</time>
-          <div>
-            Published an AWS Technical Blog post on LLM model quantization techniques for AWS Inferentia.
-            <a href="https://aws.amazon.com/ko/blogs/tech/llm-model-quantization-techniques-for-aws-inferentia-by-nota-ai/" target="_blank" rel="noreferrer">Read</a>
-          </div>
-        </li>
-        <li>
-          <time datetime="2026-03-11">Mar 11, 2026</time>
-          <div>
-            Released NotaMoEQuant versions of Solar-Open-100B for efficient MoE-based LLM deployment.
-            <a href="https://huggingface.co/nota-ai/Solar-Open-100B-NotaMoEQuant-Int4" target="_blank" rel="noreferrer">INT4</a>
-            <a href="https://huggingface.co/nota-ai/Solar-Open-100B-NotaMoEQuant-NVFP4" target="_blank" rel="noreferrer">NVFP4</a>
-          </div>
-        </li>
-        <li>
-          <time datetime="2026-04-22">Apr 22, 2026</time>
-          <div>
-            Won 1st Place in Track C and the Overall Grand Prize at the NVIDIA Nemotron Hackathon Seoul.
-            <a href="https://blogs.nvidia.co.kr/blog/nvidia-build-a-claw-korea-2026-recap/" target="_blank" rel="noreferrer">NVIDIA recap</a>
-            <a href="https://www.nota.ai/community/nvidia-nemotron-hackathon-grand-prize-among-20-teams-behind-two-sleepless-days" target="_blank" rel="noreferrer">Interview</a>
-          </div>
-        </li>
-        <li>
-          <time datetime="2026-06-04">Jun 4, 2026</time>
-          <div>
-            Released the arXiv preprint <em>Value-and-Structure Alignment for Routing-Consistent Quantization of Mixture-of-Experts Models</em>.
-            <a href="https://arxiv.org/abs/2606.05688" target="_blank" rel="noreferrer">arXiv</a>
-            <a href="https://arxiv.org/pdf/2606.05688" target="_blank" rel="noreferrer">PDF</a>
-          </div>
-        </li>
-        <li>
-          <time datetime="2026-06-11">Jun 11, 2026</time>
-          <div>
-            Two MoE quantization papers were accepted to AdaptFM @ ICML 2026.
-            <a href="https://www.prnewswire.com/news-releases/nota-ai-has-two-moe-quantization-papers-accepted-at-icml-2026-workshop-demonstrating-global-competitiveness-in-large-scale-ai-optimization-302796634.html" target="_blank" rel="noreferrer">News</a>
-          </div>
-        </li>
-      </ol>
-    </section>
+<section id="publication" class="section" aria-labelledby="publication-title">
+  <div class="section-head">
+    <h2 id="publication-title">Publication</h2>
+  </div>
 
-    <section id="about" class="section">
-      <div class="section-heading">
-        <h2>About</h2>
-      </div>
-      <p>
-        I am a Senior AI Research Engineer at Nota Inc. My work spans efficient LLM/VLM systems,
-        quantization, pruning, knowledge distillation, model porting, NPU/GPU-aware optimization,
-        vLLM-based serving, and uncertainty-aware NLP. I received my Ph.D. in Computer Science
-        from KAIST, advised by Jong C. Park.
-      </p>
-      <div class="interest-grid" aria-label="Research interests">
-        <span>Efficient LLMs/VLMs</span>
-        <span>MoE Quantization</span>
-        <span>Model Compression</span>
-        <span>On-device AI</span>
-        <span>Reliable NLP</span>
-        <span>Human-centric CV</span>
-      </div>
-    </section>
-
-    <section id="publications" class="section">
-      <div class="section-heading">
-        <h2>Publications</h2>
-        <p>Selected papers. Add local PDFs under <code>papers/</code> whenever needed.</p>
-      </div>
-
-      <article class="publication">
+  <div class="paged-list" data-page-size="7">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>DREAM-MoE: Downstream Routing Error-Aware Margin-Preserving Quantization for Mixture-of-Experts Large Language Models</h3>
         <p><strong>Hancheol Park</strong>, Geonho Lee, Tae-Ho Kim. <em>AdaptFM @ ICML</em>, 2026.</p>
-        <div class="paper-links">
-          <a href="https://openreview.net/attachment?id=Wyhqwjl51A&name=pdf" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://openreview.net/pdf?id=Wyhqwjl51A">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>SRA-MoE: Output-Aware Selective Router Alignment for MoE Quantization</h3>
         <p>Geonho Lee, <strong>Hancheol Park</strong>, Seunghyun Lee, Jungwook Choi, Tae-Ho Kim. <em>AdaptFM @ ICML</em>, 2026.</p>
-        <div class="paper-links">
-          <span class="pending-link">PDF to add</span>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://openreview.net/pdf?id=H0NoX02erJ">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Value-and-Structure Alignment for Routing-Consistent Quantization of Mixture-of-Experts Models</h3>
         <p><strong>Hancheol Park</strong>, Geonho Lee, Tairen Piao, Tae-Ho Kim. <em>arXiv preprint</em>, 2026.</p>
-        <div class="paper-links">
-          <a href="https://arxiv.org/abs/2606.05688" target="_blank" rel="noreferrer">arXiv</a>
-          <a href="https://arxiv.org/pdf/2606.05688" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://arxiv.org/pdf/2606.05688">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Nota AI at GenAI Detection Task 1: Unseen Language-Aware Detection System for Multilingual Machine-Generated Text</h3>
         <p><strong>Hancheol Park</strong>, Jaeyeon Kim, Geonmin Kim, Tae-Ho Kim. <em>GenAIDetect @ COLING</em>, 2025.</p>
-        <div class="paper-links">
-          <a href="https://aclanthology.org/2025.genaidetect-1.19/" target="_blank" rel="noreferrer">ACL Anthology</a>
-          <a href="https://aclanthology.org/2025.genaidetect-1.19.pdf" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://aclanthology.org/2025.genaidetect-1.19.pdf">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Where do LLMs Encode the Knowledge to Assess the Ambiguity?</h3>
         <p><strong>Hancheol Park</strong>, Geonmin Kim. <em>COLING Industry Track</em>, 2025.</p>
-        <div class="paper-links">
-          <a href="https://aclanthology.org/2025.coling-industry.38/" target="_blank" rel="noreferrer">ACL Anthology</a>
-          <a href="https://aclanthology.org/2025.coling-industry.38.pdf" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://aclanthology.org/2025.coling-industry.38.pdf">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Assessing the Answerability of Queries in Retrieval-Augmented Code Generation</h3>
         <p>Geonmin Kim, Jaeyeon Kim, <strong>Hancheol Park</strong>, Wooksu Shin, Tae-Ho Kim. <em>arXiv preprint</em>, 2024.</p>
-        <div class="paper-links">
-          <a href="https://arxiv.org/abs/2411.05547" target="_blank" rel="noreferrer">arXiv</a>
-          <a href="https://arxiv.org/pdf/2411.05547" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://arxiv.org/pdf/2411.05547">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Self-Knowledge Distillation for Learning Ambiguity</h3>
         <p><strong>Hancheol Park</strong>, Soyeong Jeong, Sukmin Cho, Jong C. Park. <em>arXiv preprint</em>, 2024.</p>
-        <div class="paper-links">
-          <a href="https://arxiv.org/abs/2406.09719" target="_blank" rel="noreferrer">arXiv</a>
-          <a href="https://arxiv.org/pdf/2406.09719" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://arxiv.org/pdf/2406.09719">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Cluster Self-Refinement for Enhanced Online Multi-Camera People Tracking</h3>
         <p>Jeongho Kim, Wooksu Shin, <strong>Hancheol Park</strong>, Donghyuk Choi. <em>AI City Challenge Workshop @ CVPR</em>, 2024.</p>
-        <div class="paper-links">
-          <a href="https://openaccess.thecvf.com/content/CVPR2024W/AICity/html/Kim_Cluster_Self-Refinement_for_Enhanced_Online_Multi-Camera_People_Tracking_CVPRW_2024_paper.html" target="_blank" rel="noreferrer">CVF</a>
-          <a href="https://openaccess.thecvf.com/content/CVPR2024W/AICity/papers/Kim_Cluster_Self-Refinement_for_Enhanced_Online_Multi-Camera_People_Tracking_CVPRW_2024_paper.pdf" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://openaccess.thecvf.com/content/CVPR2024W/AICity/papers/Kim_Cluster_Self-Refinement_for_Enhanced_Online_Multi-Camera_People_Tracking_CVPRW_2024_paper.pdf">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Road Object Detection Robust to Distorted Objects at the Edge Regions of Images</h3>
         <p>Wooksu Shin, Donghyuk Choi, <strong>Hancheol Park</strong>, Jeongho Kim. <em>AI City Challenge Workshop @ CVPR</em>, 2024.</p>
-        <div class="paper-links">
-          <a href="https://openaccess.thecvf.com/content/CVPR2024W/AICity/html/Shin_Road_Object_Detection_Robust_to_Distorted_Objects_at_the_Edge_CVPRW_2024_paper.html" target="_blank" rel="noreferrer">CVF</a>
-          <a href="https://openaccess.thecvf.com/content/CVPR2024W/AICity/papers/Shin_Road_Object_Detection_Robust_to_Distorted_Objects_at_the_Edge_CVPRW_2024_paper.pdf" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://openaccess.thecvf.com/content/CVPR2024W/AICity/papers/Shin_Road_Object_Detection_Robust_to_Distorted_Objects_at_the_Edge_CVPRW_2024_paper.pdf">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Computationally Efficient Decoders for Semantic Segmentation Models</h3>
+        <p>Donghyuk Choi, <strong>Hancheol Park</strong>, Geonmin Kim, Wooksu Shin. <em>KIISE Transactions on Computing Practices</em>, 2023.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11646275">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Efficient Semantic Segmentation Models with Weighted Sum-based Feature Fusion Decoders</h3>
+        <p>Donghyuk Choi, Wooksu Shin, <strong>Hancheol Park</strong>, Ki Min, Youngjun Yoo. <em>KCC</em>, 2023. <span class="tag">Best Presentation Award</span></p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488084">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>The First Visual Object Tracking Segmentation VOTS2023 Challenge Results</h3>
+        <p>Matej Kristan et al. (including <strong>Hancheol Park</strong>). <em>VOTS Workshop @ ICCV</em>, 2023.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://openaccess.thecvf.com/content/ICCV2023W/VOTS/papers/Kristan_The_First_Visual_Object_Tracking_Segmentation_VOTS2023_Challenge_Results_ICCVW_2023_paper.pdf">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Deep Model Compression Also Helps Models Capture Ambiguity</h3>
         <p><strong>Hancheol Park</strong>, Jong C. Park. <em>ACL Long Paper</em>, 2023.</p>
-        <div class="paper-links">
-          <a href="https://aclanthology.org/2023.acl-long.381/" target="_blank" rel="noreferrer">ACL Anthology</a>
-          <a href="https://aclanthology.org/2023.acl-long.381.pdf" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://aclanthology.org/2023.acl-long.381.pdf">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Question-Answering in a Low-resourced Language: Benchmark Dataset and Models for Tigrinya</h3>
-        <p>Fitsum Gaim, Wonsuk Yang, <strong>Hancheol Park</strong>, Jong C. Park. <em>ACL Long Paper</em>, 2023. <span class="award">Outstanding Paper Award</span></p>
-        <div class="paper-links">
-          <a href="https://aclanthology.org/2023.acl-long.661/" target="_blank" rel="noreferrer">ACL Anthology</a>
-          <a href="https://aclanthology.org/2023.acl-long.661.pdf" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+        <p>Fitsum Gaim, Wonsuk Yang, <strong>Hancheol Park</strong>, Jong C. Park. <em>ACL Long Paper</em>, 2023. <span class="tag">Outstanding Paper Award</span></p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://aclanthology.org/2023.acl-long.661.pdf">PDF</a></div>
+    </article>
 
-      <article class="publication">
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
         <h3>Addressing the Occlusion Problem in Multi-Camera People Tracking with Human Pose Estimation</h3>
-        <p>Jeongho Kim*, Wooksu Shin*, <strong>Hancheol Park*</strong>, Jongwon Baek. <em>AI City Challenge Workshop @ CVPR</em>, 2023. <span class="note">* Equal contribution</span></p>
-        <div class="paper-links">
-          <a href="https://openaccess.thecvf.com/content/CVPR2023W/AICity/html/Kim_Addressing_the_Occlusion_Problem_in_Multi-Camera_People_Tracking_With_Human_CVPRW_2023_paper.html" target="_blank" rel="noreferrer">CVF</a>
-          <a href="https://openaccess.thecvf.com/content/CVPR2023W/AICity/papers/Kim_Addressing_the_Occlusion_Problem_in_Multi-Camera_People_Tracking_With_Human_CVPRW_2023_paper.pdf" target="_blank" rel="noreferrer">PDF</a>
-        </div>
-      </article>
+        <p>Jeongho Kim*, Wooksu Shin*, <strong>Hancheol Park*</strong>, Jongwon Baek. <em>AI City Challenge Workshop @ CVPR</em>, 2023. <span class="tag">* Equal contribution</span></p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://openaccess.thecvf.com/content/CVPR2023W/AICity/papers/Kim_Addressing_the_Occlusion_Problem_in_Multi-Camera_People_Tracking_With_Human_CVPRW_2023_paper.pdf">PDF</a></div>
+    </article>
 
-      <details class="more-list">
-        <summary>Earlier publications</summary>
-        <ul>
-          <li><strong>Hancheol Park</strong>, Kyo-Joong Oh, Ho-Jin Choi, Gahgene Gweon. Constructing a Paraphrase Database for Agglutinative Languages. <em>Data &amp; Knowledge Engineering</em>, 2019.</li>
-          <li>Huije Lee, <strong>Hancheol Park</strong>, Wonsuk Yang, Jong C. Park. Detection of Non-Standard Meaning Usage with Word Embedding. <em>HCIK</em>, 2018.</li>
-          <li>Wonsuk Yang, <strong>Hancheol Park</strong>, Jong C. Park. Neural Theorem Prover with Word Embedding for Efficient Automatic Annotation. <em>Journal of KIISE</em>, 2017.</li>
-          <li><strong>Hancheol Park</strong>, Jung-Ho Kim, Jong C. Park. Addressing Low-Resource Problems in Statistical Machine Translation of Manual Signals in Sign Language. <em>Journal of KIISE</em>, 2017.</li>
-          <li><strong>Hancheol Park</strong>, Gahgene Gweon, Jeong Heo. Affix Modification-Based Bilingual Pivoting Method for Paraphrase Extraction in Agglutinative Languages. <em>BigComp</em>, 2016. <span class="award">AFNLP Best Asian Paper Award</span></li>
-          <li><strong>Hancheol Park</strong>, Gahgene Gweon. Initiating Moderation in Problematic Smartphone Usage Patterns. <em>CHI Extended Abstracts</em>, 2015.</li>
-        </ul>
-      </details>
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>A Unified Compression Framework for Efficient Speech-Driven Talking-Face Generation</h3>
+        <p>Bo-Kyeong Kim, Jaemin Kang, Daeun Seo, <strong>Hancheol Park</strong>, Shinkook Choi, Hyoung-Kyu Song, Hyungshin Kim, Sungsu Lim. <em>On-Device Intelligence Workshop @ MLSys</em>, 2023.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://arxiv.org/pdf/2304.00471">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Cut Inner Layers: A Structured Pruning Strategy for Efficient U-Net GANs</h3>
+        <p>Bo-Kyeong Kim, Shinkook Choi, <strong>Hancheol Park</strong>. <em>HAET Workshop @ ICML</em>, 2022.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://arxiv.org/pdf/2206.14658">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Constructing a Paraphrase Database for Agglutinative Languages</h3>
+        <p><strong>Hancheol Park</strong>, Kyo-Joong Oh, Ho-Jin Choi, Gahgene Gweon. <em>Data & Knowledge Engineering</em>, 2019.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0169023X1730349X">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Detection of Non-Standard Meaning Usage with Word Embedding</h3>
+        <p>Huije Lee, <strong>Hancheol Park</strong>, Wonsuk Yang, Jong C. Park. <em>HCIK</em>, 2018.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07401393">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Predicting Symptoms of Depression for Social Media Users via Linguistic Patterns</h3>
+        <p>Hoyun Song, <strong>Hancheol Park</strong>, Wonsuk Yang, Jong C. Park. <em>KSC</em>, 2017.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322244">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Neural Theorem Prover with Word Embedding for Efficient Automatic Annotation</h3>
+        <p>Wonsuk Yang, <strong>Hancheol Park</strong>, Jong C. Park. <em>Journal of KIISE</em>, 2017.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07153934">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Addressing Low-Resource Problems in Statistical Machine Translation of Manual Signals in Sign Language</h3>
+        <p><strong>Hancheol Park</strong>, Jung-Ho Kim, Jong C. Park. <em>Journal of KIISE</em>, 2017.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07111231">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Enhanced Sign Language Transcription System via Hand Tracking and Pose Estimation</h3>
+        <p>Jung-Ho Kim, Najoung Kim, <strong>Hancheol Park</strong>, Jong C. Park. <em>Journal of Computing Science and Engineering</em>, 2016.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://koreascience.kr/article/JAKO201630762631870.pdf">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Neural Theorem Prover with Word Embedding for Efficient Automatic Annotation</h3>
+        <p>Wonsuk Yang, <strong>Hancheol Park</strong>, Jong C. Park. <em>HCLT</em>, 2016. <span class="tag">Best Paper Award</span></p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://koreascience.or.kr/article/CFKO201631951960324.pdf">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Addressing Low-Resource Problems in Statistical Machine Translation of Sign Language</h3>
+        <p><strong>Hancheol Park</strong>, Jung-Ho Kim, Jong C. Park. <em>KCC</em>, 2016. <span class="tag">Best Paper Award</span></p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07017620">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Affix Modification-Based Bilingual Pivoting Method for Paraphrase Extraction in Agglutinative Languages</h3>
+        <p><strong>Hancheol Park</strong>, Gahgene Gweon, Jeong Heo. <em>BigComp</em>, 2016. <span class="tag">AFNLP Best Asian Paper Award</span></p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="assets/paper/affix-modification-based-bilingual-pivoting-method-for-paraphrase-extraction-in.pdf">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>The Correlation between Search Quality and Query Popularity</h3>
+        <p>Jong Myoung Kim, <strong>Hancheol Park</strong>, Gahgene Gweon, Jeong Hur. <em>BigComp</em>, 2016.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://ieeexplore.ieee.org/document/7425946/">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Initiating Moderation in Problematic Smartphone Usage Patterns</h3>
+        <p><strong>Hancheol Park</strong>, Gahgene Gweon. <em>CHI Extended Abstracts</em>, 2015.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="ahttps://dl.acm.org/doi/10.1145/2702613.2732886">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Measuring Popularity of Machine-Generated Sentences Using Term Count, Document Frequency, and Dependency Language Model</h3>
+        <p>Jong Myoung Kim, <strong>Hancheol Park</strong>, Young-Seob Jeong, Ho-Jin Choi, Gahgene Gweon, Jeong Hur. <em>PACLIC</em>, 2015.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://aclanthology.org/Y15-2037.pdf">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>Sentential Paraphrase Generation for Agglutinative Languages Using SVM with a String Kernel</h3>
+        <p><strong>Hancheol Park</strong>, Gahgene Gweon, Ho-Jin Choi, Jeong Heo, Pum-Mo Ryu. <em>PACLIC</em>, 2014.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://aclanthology.org/Y14-1074.pdf">PDF</a></div>
+    </article>
+
+    <article class="list-item publication-item" data-item>
+      <div class="item-main">
+        <h3>An Automatic Evaluation Metric for Korean Paraphrase via Semantic Frame</h3>
+        <p><strong>Hancheol Park</strong>, Gahgene Gweon, Ho-Jin Choi. <em>KIPS</em>, 2014.</p>
+      </div>
+      <div class="item-links"><a class="mini-link pdf-link" href="https://kiss.kstudy.com/Detail/Ar?key=3874368">PDF</a></div>
+    </article>
+  </div>
+</section>    
+
+    <section id="patent" class="section" aria-labelledby="patent-title">
+      <div class="section-head">
+        <h2 id="patent-title">Granted Patent</h2>
+
+      </div>
+      <div class="paged-list" data-page-size="7">
+        <article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Method and System for Computationally Efficient High-Performance Object Detection</h3>
+    <p><strong>Hancheol Park</strong>. KR Patent No. 10-2931775; Application No. 10-2022-0132409; Granted.</p>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Method and System for Compressing Natural Language Understanding Models via Layer Pruning</h3>
+    <p><strong>Hancheol Park</strong>. KR Patent No. 10-2909777; Application No. 10-2022-0132410; Granted.</p>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Technique for Reducing Hallucinated Answers from AI-Based Language Models</h3>
+    <p>Geonmin Kim, Jaeyeon Kim, Wooksu Shin, <strong>Hancheol Park</strong>. KR Patent No. 10-2916056; Application No. 10-2024-0116795; Granted.</p>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Method and Apparatus for Early Fire Detection</h3>
+    <p>Jeongho Kim, <strong>Hancheol Park</strong>. KR Patent No. 10-2873458; Application No. 10-2023-0126929; Granted.</p>
+  </div>
+  <span class="year-badge">2025</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Method and Apparatus for Determining Ambiguity in an Input Prompt</h3>
+    <p><strong>Hancheol Park</strong>, Geonmin Kim. KR Patent No. 10-2841030; Application No. 10-2024-0127486; Granted.</p>
+  </div>
+  <span class="year-badge">2025</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Method for Estimating Crowd Count, Method for Training a Model for Crowd Count Estimation, and Electronic Device for Performing the Same</h3>
+    <p><strong>Hancheol Park</strong>. KR Patent No. 10-2779724; Application No. 10-2023-0145565; Granted.</p>
+  </div>
+  <span class="year-badge">2025</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Method of Lightweighting a Neural Network for Object Recognition, Method of Recognizing an Object Using the Lightweighted Neural Network, and Electronic Device for Performing the Same</h3>
+    <p>Hyungjun Lee, <strong>Hancheol Park</strong>. US Patent No. 12,443,828; Application No. 18/932,549; Granted.</p>
+  </div>
+  <span class="year-badge">2025</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Method of Lightweighting a Neural Network for Object Recognition, Method of Recognizing an Object Using the Lightweighted Neural Network, and Electronic Device for Performing the Same</h3>
+    <p>Hyungjun Lee, <strong>Hancheol Park</strong>. KR Patent No. 10-2740182; Application No. 10-2023-0154173; Granted.</p>
+  </div>
+  <span class="year-badge">2024</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Knowledge Distillation Method and System Specialized for Pruning-Based Deep Neural Network Compression</h3>
+    <p><strong>Hancheol Park</strong>, Tae-Ho Kim. KR Patent No. 10-2597184; Application No. 10-2022-7041865; Granted.</p>
+  </div>
+  <span class="year-badge">2023</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Statement Reliability Evaluation System and Method Using Commonsense Knowledge and Linguistic Patterns</h3>
+    <p>Jong C. Park, <strong>Hancheol Park</strong>, Heeje Lee, Wonsuk Yang. KR Patent No. 10-2439165; Application No. 10-2020-0161606; Granted.</p>
+  </div>
+  <span class="year-badge">2022</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>System and Method for Constructing Emotion Lexicon by Paraphrasing and Recognizing Emotion Frames</h3>
+    <p>Jong C. Park, <strong>Hancheol Park</strong>, Jin-Woo Chung, Huije Lee. KR Patent No. 10-2398683; Application No. 10-2017-0106064; Granted.</p>
+  </div>
+  <span class="year-badge">2022</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Method and System for Personality Recognition from Dialogues</h3>
+    <p>Jong C. Park, <strong>Hancheol Park</strong>, Hoyun Song, Heeje Lee. KR Patent No. 10-2319013; Application No. 10-2020-0011541; Granted.</p>
+  </div>
+  <span class="year-badge">2021</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>Apparatus for Detecting Non-standard Meaning Usage of Words, Method for Detecting Non-standard Meaning Usage of Words, and Recording Medium</h3>
+    <p>Jong C. Park, Heeje Lee, <strong>Hancheol Park</strong>, Wonsuk Yang. KR Patent No. 10-2204341; Application No. 10-2019-0025645; Granted.</p>
+  </div>
+  <span class="year-badge">2021</span>
+</article>
+<article class="list-item patent-item" data-item>
+  <div class="item-main">
+    <h3>System and Method for Communication Training Program over Virtual Reality and Continued Feedback via Mobile Device</h3>
+    <p>Jong C. Park, Jinah Park, Jung-Ho Kim, Youngjin An, Wonsuk Yang, <strong>Hancheol Park</strong>. KR Patent No. 10-1998482; Application No. 10-2017-0154022; Granted.</p>
+  </div>
+  <span class="year-badge">2019</span>
+</article>
+      </div>
     </section>
 
-    <section id="projects" class="section">
-      <div class="section-heading">
-        <h2>Selected Projects</h2>
+    <section id="awards-honors" class="section" aria-labelledby="awards-title">
+      <div class="section-head">
+        <h2 id="awards-title">Awards &amp; Honors</h2>
       </div>
-      <div class="card-grid">
-        <article class="card">
-          <h3>Sovereign AI Foundation Model Project</h3>
-          <p>Technical owner and lead developer for MoE-specific compression, INT4/NVFP4 quantization, and expert pruning for Solar-Open models.</p>
-          <span>2025 - Present</span>
-        </article>
-        <article class="card">
-          <h3>LLM Porting and Optimization for Qualcomm NPUs</h3>
-          <p>Optimization and porting workflows for Llama, Qwen, and EXAONE targeting Qualcomm NPU execution environments.</p>
-          <span>2025</span>
-        </article>
-        <article class="card">
-          <h3>Hybrid LLM System for SK Telecom</h3>
-          <p>Hybrid routing system between mobile SLMs and server-side LLMs based on query difficulty, showcased at MWC 2025.</p>
-          <span>2024</span>
-        </article>
-        <article class="card">
-          <h3>Efficient VLMs for On-device Industrial Safety</h3>
-          <p>Lightweight VLMs under 4B parameters deployed on Snapdragon-based mobile and QRB5165 industrial platforms.</p>
-          <span>2024</span>
-        </article>
+      <div class="paged-list" data-page-size="7">
+        <article class="list-item" data-item>
+  <div class="item-main">
+    <h3>NVIDIA Nemotron Hackathon Seoul</h3>
+    <p>Track C: Nemotron for Synthetic Data Generation (SDG), 1st Place in Track C and Overall Winner, NVIDIA.</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>GenAI Content Detection Task 1</h3>
+    <p>Binary Multilingual Machine-Generated Text Detection, Subtask B: Multilingual MGT Detection, 3rd Place, GenAIDetect Workshop, COLING.</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2025</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>NVIDIA AI City Challenge 2024 Track 4</h3>
+    <p>Road Object Detection in Fish-Eye Cameras, 2nd Place out of 53 teams, CVPR.</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2024</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>NVIDIA AI City Challenge 2024 Track 1</h3>
+    <p>Multi-Camera People Tracking, 3rd Place out of 15 teams, CVPR.</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2024</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>NVIDIA AI City Challenge 2023 Track 1</h3>
+    <p>Multi-Camera People Tracking, Top 10, CVPR.</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2023</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Visual Object Tracking 2023 Challenge</h3>
+    <p>2nd Place out of 47 teams in accuracy, ICCV.</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2023</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Outstanding Paper Award</h3>
+    <p>Association for Computational Linguistics (ACL).</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2023</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Best SK AI Partner</h3>
+    <p>SK Tech Summit.</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2023</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Best Presentation Award</h3>
+    <p>Korea Computer Congress (KCC).</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2023</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Best Paper Award</h3>
+    <p>Annual Conference on Human & Cognitive Language Technology (HCLT).</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2016</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Best Paper Award</h3>
+    <p>Korea Computer Congress (KCC).</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2016</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>AFNLP Best Asian Paper Award</h3>
+    <p>IEEE International Conference on Big Data and Smart Computing (BigComp).</p>
+    <div class="item-links"></div>
+  </div>
+  <span class="year-badge">2016</span>
+</article>
       </div>
     </section>
 
-    <section id="awards" class="section">
-      <div class="section-heading">
-        <h2>Awards &amp; Honors</h2>
+    <section id="public-highlights" class="section" aria-labelledby="highlights-title">
+      <div class="section-head">
+        <h2 id="highlights-title">Public Highlights</h2>
       </div>
-      <ul class="compact-list">
-        <li><strong>NVIDIA Nemotron Hackathon Seoul</strong> - Track C 1st Place and Overall Winner, 2026.</li>
-        <li><strong>GenAI Content Detection Task 1</strong> - 3rd Place, GenAIDetect Workshop, COLING 2025.</li>
-        <li><strong>NVIDIA AI City Challenge 2024 Track 4</strong> - 2nd Place out of 53 teams, CVPR 2024.</li>
-        <li><strong>NVIDIA AI City Challenge 2024 Track 1</strong> - 3rd Place out of 15 teams, CVPR 2024.</li>
-        <li><strong>Outstanding Paper Award</strong> - ACL 2023.</li>
-        <li><strong>AFNLP Best Asian Paper Award</strong> - BigComp 2016.</li>
-      </ul>
-    </section>
-
-    <section id="experience" class="section">
-      <div class="section-heading">
-        <h2>Experience</h2>
-      </div>
-      <div class="experience-item">
-        <div>
-          <h3>Nota Inc.</h3>
-          <p>Senior AI Research Engineer</p>
-        </div>
-        <span>Sep. 2020 - Present</span>
-      </div>
-      <ul class="compact-list nested">
-        <li>Tech Lead, NetsPresso XPU Enabler, Sep. 2025 - Present.</li>
-        <li>Team Lead, NetsPresso Application, Sep. 2022 - Dec. 2025.</li>
-        <li>Team Lead, NetsPresso Performance, Sep. 2020 - Dec. 2022.</li>
-      </ul>
-    </section>
-
-    <section id="education" class="section">
-      <div class="section-heading">
-        <h2>Education</h2>
-      </div>
-      <div class="experience-item">
-        <div>
-          <h3>Korea Advanced Institute of Science and Technology (KAIST)</h3>
-          <p>Ph.D. in Computer Science<br />Thesis: Capturing Ambiguity in Natural Language Understanding Tasks with Information from Internal Layers.<br />Advisor: Jong C. Park</p>
-        </div>
-        <span>Feb. 2024</span>
+      <div class="paged-list" data-page-size="7">
+        <article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Two MoE Quantization Papers Accepted to ICML 2026 Workshop</h3>
+    <p>Media coverage on two MoE quantization papers accepted to an ICML 2026 workshop.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.kipost.net/news/articleViewAmp.html?idxno=339062" target="_blank" rel="noreferrer">News Article</a></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>NVIDIA Nemotron Dev Days Seoul</h3>
+    <p>YouTube live session and hackathon highlights.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.youtube.com/watch?v=e8g-pzGPupg&amp;t=2041s" target="_blank" rel="noreferrer">YouTube</a></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>NVIDIA Korea Blog Recap</h3>
+    <p>NVIDIA Developer Days Seoul 2026 recap.</p>
+    <div class="item-links"><a class="mini-link" href="https://blogs.nvidia.co.kr/blog/nvidia-build-a-claw-korea-2026-recap/" target="_blank" rel="noreferrer">NVIDIA Blog</a></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>LLM Model Quantization Techniques for AWS Inferentia by Nota AI</h3>
+    <p>Technical blog on LLM quantization techniques for AWS Inferentia.</p>
+    <div class="item-links"><a class="mini-link" href="https://aws.amazon.com/ko/blogs/tech/llm-model-quantization-techniques-for-aws-inferentia-by-nota-ai/" target="_blank" rel="noreferrer">AWS Blog</a></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Two MoE Quantization Papers Accepted to an ICML 2026 Workshop</h3>
+    <p>Nota AI community post about accepted MoE quantization papers.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.nota.ai/community/two-papers-discussing-quantization-methods-specialized-for-moe-llms-accepted-to-an-icml-2026-workshop" target="_blank" rel="noreferrer">Nota AI</a></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>NotaMoEQuantization: An MoE-Specific Quantization Method for Solar-Open-100B</h3>
+    <p>Technical writing on MoE-specific quantization for Solar-Open-100B.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.nota.ai/community/notamoequantization-an-moe-specific-quantization-method-for-solar-open-100b" target="_blank" rel="noreferrer">Nota AI</a></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Solar-Open-100B-NotaMoEQuant-Int4</h3>
+    <p>Public quantized release of Upstage Solar-Open-100B with Int4 weight-only MoE-specific quantization.</p>
+    <div class="item-links"><a class="mini-link" href="https://huggingface.co/nota-ai/Solar-Open-100B-NotaMoEQuant-Int4" target="_blank" rel="noreferrer">Hugging Face</a></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Solar-Open-100B-NotaMoEQuant-NVFP4</h3>
+    <p>Public quantized release of Upstage Solar-Open-100B with NVFP4 MoE-specific quantization.</p>
+    <div class="item-links"><a class="mini-link" href="https://huggingface.co/nota-ai/Solar-Open-100B-NotaMoEQuant-NVFP4" target="_blank" rel="noreferrer">Hugging Face</a></div>
+  </div>
+  <span class="year-badge">2026</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Unseen Language-Aware Detection System for Multilingual Machine-Generated Text</h3>
+    <p>Nota AI technical writing.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.nota.ai/community/where-do-llms-encode-the-knowledge-to-assess-the-ambiguity-6zjbl" target="_blank" rel="noreferrer">Nota AI</a></div>
+  </div>
+  <span class="year-badge">2025</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Where Do LLMs Encode the Knowledge to Assess the Ambiguity?</h3>
+    <p>Nota AI technical writing.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.nota.ai/community/where-do-llms-encode-the-knowledge-to-assess-the-ambiguity" target="_blank" rel="noreferrer">Nota AI</a></div>
+  </div>
+  <span class="year-badge">2025</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>Deploying an Efficient Vision-Language Model on Mobile Devices</h3>
+    <p>Nota AI technical writing.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.nota.ai/community/deploying-an-efficient-vision-language-model-on-mobile-devices" target="_blank" rel="noreferrer">Nota AI</a></div>
+  </div>
+  <span class="year-badge">2024</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>KAIST News: ACL 2023 Outstanding Paper Award</h3>
+    <p>KAIST news coverage for low-resource Tigrinya question answering.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.kaist.ac.kr/news/html/news/?mode=V&amp;mng_no=30290&amp;skey=&amp;sval=Data&amp;list_s_date=&amp;list_e_date=&amp;GotoPage=11" target="_blank" rel="noreferrer">KAIST News</a></div>
+  </div>
+  <span class="year-badge">2023</span>
+</article>
+<article class="list-item" data-item>
+  <div class="item-main">
+    <h3>NVIDIA GTC 2023 Posters Spotlight: Computer Vision</h3>
+    <p>Public presentation highlight at NVIDIA GTC 2023.</p>
+    <div class="item-links"><a class="mini-link" href="https://www.nvidia.com/en-us/on-demand/session/gtcspring23-s52409/" target="_blank" rel="noreferrer">NVIDIA</a></div>
+  </div>
+  <span class="year-badge">2023</span>
+</article>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> Hancheol Park. Last updated for 2026 news.</p>
+    <p>© 2026 Hancheol Park.</p>
   </footer>
 
   <script>
-    const toggle = document.querySelector('.nav-toggle');
-    const links = document.querySelector('.nav-links');
-    toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(open));
+    document.querySelectorAll('.paged-list').forEach((list) => {
+      const pageSize = Number(list.dataset.pageSize || 7);
+      const items = Array.from(list.querySelectorAll('[data-item]'));
+      const totalPages = Math.max(1, Math.ceil(items.length / pageSize));
+      const pager = document.createElement('nav');
+      pager.className = 'pager';
+      pager.setAttribute('aria-label', 'Pagination');
+      list.after(pager);
+
+      function render(page) {
+        items.forEach((item, index) => {
+          const visible = index >= (page - 1) * pageSize && index < page * pageSize;
+          item.hidden = !visible;
+        });
+        pager.innerHTML = '';
+        for (let i = 1; i <= totalPages; i++) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.textContent = i;
+          button.setAttribute('aria-label', 'Go to page ' + i);
+          if (i === page) button.setAttribute('aria-current', 'page');
+          button.addEventListener('click', () => render(i));
+          pager.appendChild(button);
+          if (i < totalPages) {
+            const sep = document.createElement('span');
+            sep.className = 'sep';
+            sep.textContent = '|';
+            pager.appendChild(sep);
+          }
+        }
+      }
+      render(1);
     });
-    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
